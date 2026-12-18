@@ -1,0 +1,6 @@
+{
+  "name": "Chandigarh Taxi Service",
+  "description": "Reliable one-way cab and outstation taxi service from Chandigarh to Delhi, Shimla, Manali, Amritsar, and Chandigarh Airport (IXC).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
